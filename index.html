@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABCchallenge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <span class="brand-icon">🔤</span>
+      <span class="brand-name">ABCchallenge</span>
+    </div>
+    <div class="navbar-counter">
+      <span class="counter-label">Letras descubiertas</span>
+      <span class="counter-badge" id="contador">0</span>
+      <span class="counter-total">/ 26</span>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1 class="hero-title">¡Aprende el abecedario!</h1>
+    <p class="hero-subtitle">Haz clic en cada letra para descubrir su imagen y palabra</p>
+    <div class="filtros">
+      <button class="btn-filtro activo" onclick="filtrar('todas')">Todas</button>
+      <button class="btn-filtro" onclick="filtrar('vocal')">Vocales</button>
+    </div>
+  </header>
+
+  <main class="galeria">
+
+    <div class="card" data-tipo="vocal" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>A</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Hapus_Mango.jpg/320px-Hapus_Mango.jpg" alt="Aguacate">
+          <h3>Aguacate</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>B</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/YellowLabradorLooking_new.jpg/320px-YellowLabradorLooking_new.jpg" alt="Burro">
+          <h3>Burro</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>C</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Cat03.jpg/320px-Cat03.jpg" alt="Caballo">
+          <h3>Caballo</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>D</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/YellowLabradorLooking_new.jpg/320px-YellowLabradorLooking_new.jpg" alt="Delfín">
+          <h3>Delfín</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="vocal" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>E</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/African_Bush_Elephant.jpg/320px-African_Bush_Elephant.jpg" alt="Elefante">
+          <h3>Elefante</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>F</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Culinary_fruits_front_view.jpg/320px-Culinary_fruits_front_view.jpg" alt="Fresa">
+          <h3>Fresa</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>G</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Cat03.jpg/320px-Cat03.jpg" alt="Gato">
+          <h3>Gato</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>H</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Icecream_waffles.jpg/320px-Icecream_waffles.jpg" alt="Helado">
+          <h3>Helado</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="vocal" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>I</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Iguana_iguana_portrait.jpg/320px-Iguana_iguana_portrait.jpg" alt="Iguana">
+          <h3>Iguana</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>J</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Hapus_Mango.jpg/320px-Hapus_Mango.jpg" alt="Jirafa">
+          <h3>Jirafa</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>K</h1></div>
+        <div class="card-dorso">
+          <img src="https://pin.it/5qAGMJQ1z" alt="Koala">
+          <h3>Koala</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>L</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/African_Bush_Elephant.jpg/320px-African_Bush_Elephant.jpg" alt="León">
+          <h3>León</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>M</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Hapus_Mango.jpg/320px-Hapus_Mango.jpg" alt="Manzana">
+          <h3>Manzana</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>N</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Culinary_fruits_front_view.jpg/320px-Culinary_fruits_front_view.jpg" alt="Naranja">
+          <h3>Naranja</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>Ñ</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Good_Food_Display_-_NCI_Visuals_Online.jpg/320px-Good_Food_Display_-_NCI_Visuals_Online.jpg" alt="Ñame">
+          <h3>Ñame</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="vocal" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>O</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Orca_Pod_Kenai_Fjords.jpg/320px-Orca_Pod_Kenai_Fjords.jpg" alt="Oso">
+          <h3>Oso</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>P</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Iguana_iguana_portrait.jpg/320px-Iguana_iguana_portrait.jpg" alt="Pato">
+          <h3>Pato</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>Q</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Icecream_waffles.jpg/320px-Icecream_waffles.jpg" alt="Queso">
+          <h3>Queso</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>R</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Cat03.jpg/320px-Cat03.jpg" alt="Rana">
+          <h3>Rana</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>S</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Culinary_fruits_front_view.jpg/320px-Culinary_fruits_front_view.jpg" alt="Sapo">
+          <h3>Sapo</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>T</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/African_Bush_Elephant.jpg/320px-African_Bush_Elephant.jpg" alt="Tigre">
+          <h3>Tigre</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="vocal" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>U</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Uva_-_Ouv_-_Grapes.jpg/320px-Uva_-_Ouv_-_Grapes.jpg" alt="Uva">
+          <h3>Uva</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>V</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/YellowLabradorLooking_new.jpg/320px-YellowLabradorLooking_new.jpg" alt="Vaca">
+          <h3>Vaca</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>W</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Icecream_waffles.jpg/320px-Icecream_waffles.jpg" alt="Waffle">
+          <h3>Waffle</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>X</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Orca_Pod_Kenai_Fjords.jpg/320px-Orca_Pod_Kenai_Fjords.jpg" alt="Xilófono">
+          <h3>Xilófono</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>Y</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Iguana_iguana_portrait.jpg/320px-Iguana_iguana_portrait.jpg" alt="Yuca">
+          <h3>Yuca</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-tipo="consonante" onclick="voltear(this)">
+      <div class="card-inner">
+        <div class="card-frente"><h1>Z</h1></div>
+        <div class="card-dorso">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Hapus_Mango.jpg/320px-Hapus_Mango.jpg" alt="Zorro">
+          <h3>Zorro</h3>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 ABCchallenge</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
